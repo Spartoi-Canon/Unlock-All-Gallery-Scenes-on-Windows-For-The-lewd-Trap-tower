@@ -1,0 +1,5 @@
+﻿Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\TheLewdTrapTower\TheLewdTrapTower]
+"ClearFloor_h752986916"=dword:000003e7
+"ClearFloor"=dword:000003e7
